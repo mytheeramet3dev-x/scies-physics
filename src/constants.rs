@@ -1,0 +1,22 @@
+pub const PI: f64 = std::f64::consts::PI;
+pub const TAU: f64 = std::f64::consts::TAU;
+pub const E: f64 = std::f64::consts::E;
+
+pub const SPEED_OF_LIGHT: f64 = 299_792_458.0;
+pub const GRAVITATIONAL_CONSTANT: f64 = 6.67430e-11;
+pub const PLANCK_CONSTANT: f64 = 6.626_070_15e-34;
+pub const REDUCED_PLANCK_CONSTANT: f64 = PLANCK_CONSTANT / TAU;
+pub const ELEMENTARY_CHARGE: f64 = 1.602_176_634e-19;
+pub const AVOGADRO_CONSTANT: f64 = 6.022_140_76e23;
+pub const BOLTZMANN_CONSTANT: f64 = 1.380_649e-23;
+pub const GAS_CONSTANT: f64 = 8.314_462_618;
+pub const FARADAY_CONSTANT: f64 = 96_485.332_12;
+pub const VACUUM_PERMITTIVITY: f64 = 8.854_187_812_8e-12;
+pub const VACUUM_PERMEABILITY: f64 = 1.256_637_062_12e-6;
+pub const COULOMB_CONSTANT: f64 = 8.987_551_792_3e9;
+pub const STANDARD_GRAVITY: f64 = 9.806_65;
+pub const STEFAN_BOLTZMANN_CONSTANT: f64 = 5.670_374_419e-8;
+pub const WIEN_DISPLACEMENT_CONSTANT: f64 = 2.897_771_955e-3;
+pub const ELECTRON_MASS: f64 = 9.109_383_701_5e-31;
+pub const PROTON_MASS: f64 = 1.672_621_923_69e-27;
+pub const NEUTRON_MASS: f64 = 1.674_927_498_04e-27;
